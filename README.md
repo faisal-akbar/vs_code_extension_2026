@@ -6,7 +6,7 @@ code --list-extensions > extensions.txt
 ### Mac and Linux:
 Run this command in your terminal:
 ```
-cat extensions.txt | xargs -L 1 code --install-extension
+xargs -L 1 code --install-extension < extensions.txt
 ```
 
 ### Windows (Command Prompt / CMD):
